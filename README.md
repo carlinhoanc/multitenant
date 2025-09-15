@@ -1,2 +1,2 @@
 # multitenant
-Sistema multitenant, multi idioma
+Sistema multitenant, multi-idioma

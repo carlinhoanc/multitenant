@@ -1,0 +1,29 @@
+.btn-acoes {
+  button {
+    &.delete {
+      &.mat-mdc-raised-button:not(:disabled) {
+        color: var(--mdc-protected-button-label-text-color, var(--mat-sys-error));
+      }
+    }
+  }
+
+  .mat-mdc-button>.mat-icon,
+  .mat-mdc-unelevated-button>.mat-icon,
+  .mat-mdc-raised-button>.mat-icon,
+  .mat-mdc-outlined-button>.mat-icon {
+    margin: 0 auto;
+  }
+}
+
+mat-card.mat-mdc-card.mdc-card.mat-mdc-card-outlined.mdc-card--outlined {
+  height: 100%;
+  margin: 0;
+  padding: 0 20px;
+  mat-card-content {
+    padding-left: 0;
+    padding-right: 0;
+    .myInputs {
+      margin-bottom: 50px;
+    }
+  }
+}

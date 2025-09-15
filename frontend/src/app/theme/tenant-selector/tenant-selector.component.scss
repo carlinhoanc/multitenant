@@ -1,0 +1,14 @@
+.contaSelecionada {
+  background-color: #adaaaa;
+  border-left: 4px solid #007bff;
+  > span {
+    line-height: 1;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.contaNaoSelecionada {
+  background-color: transparent;
+  border-left: 4px solid transparent;
+}

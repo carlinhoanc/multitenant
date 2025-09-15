@@ -1,0 +1,13 @@
+<button mat-icon-button [matMenuTriggerFor]="listacontas" (click)="buscarContas()">
+  <mat-icon>account_balance_wallet</mat-icon>
+</button>
+
+<mat-menu #listacontas="matMenu">
+@for (conta of contas; track conta.conta) {
+  <button mat-menu-item (click)="selecionarConta(conta.schema)" class="{{conta.selecionado ? 'contaSelecionada' : 'contaNaoSelecionada'}}">
+    <span class="d-flex justify-content-between gap-8">
+      <span>{{conta.conta}}</span>      @if (conta.selecionado) { <mat-icon>check</mat-icon> }
+    </span>
+  </button>
+}
+</mat-menu>

@@ -1,0 +1,15 @@
+<mat-card>
+  <div id="updateForm">
+    <h1 id="deleteContactTitle">Delete Usuário</h1>
+
+    <form class="myform">
+      <mat-card-content class="btn-acoes" >
+        <div class="myInputs">Deseja relamente excluir essa usuário??</div>
+
+        <button mat-flat-button class="m-r-4" (click)="onSubmit()">Delete</button>
+
+        <button mat-raised-button color="primary" (click)="onNoClick()">Cancel</button>
+      </mat-card-content>
+    </form>
+  </div>
+</mat-card>

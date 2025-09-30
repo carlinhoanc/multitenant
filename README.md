@@ -5,6 +5,8 @@ Nos últimos meses venho trabalhando em um projeto desafiador e muito interessan
 🔹 O que é isso na prática?
 É uma arquitetura que permite que várias empresas (tenants) utilizem a mesma aplicação, mas cada uma com seus próprios dados isolados em schemas separados. Isso garante segurança, escalabilidade e flexibilidade para o crescimento do sistema.
 
+
+
 🛠️ Backend (Spring Boot + PostgreSQL)
 
 🏗️ Gerenciamento de contas e usuários na área admin;
@@ -16,6 +18,8 @@ Nos últimos meses venho trabalhando em um projeto desafiador e muito interessan
 📜 Auditoria e histórico de ações, para maior transparência;
 
 🚀 Migrações automatizadas com Flyway separadas para cada schema.
+
+
 
 💻 Frontend (Angular)
 
@@ -29,6 +33,8 @@ Nos últimos meses venho trabalhando em um projeto desafiador e muito interessan
 
 ⚡ Integração total com APIs REST do backend, garantindo usabilidade fluida.
 
+
+
 🔹 Benefícios da abordagem multi-tenant:
 
 Redução de custos de infraestrutura;
@@ -38,6 +44,8 @@ Melhor aproveitamento de recursos;
 Escalabilidade horizontal para novos clientes;
 
 Isolamento de dados para maior segurança.
+
+
 
 📂 O projeto está disponível no GitHub:
 👉 https://github.com/carlinhoanc/multitenant/

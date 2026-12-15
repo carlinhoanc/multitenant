@@ -1,6 +1,6 @@
 <br clear="both">
 
-<h3 align="left">🚀 Novidade no ar: Desenvolvimento de Sistema Multi-Tenant</h3>
+<h3 align="left">🚀 Desenvolvimento de Sistema Multi-Tenant</h3>
 
 ###
 
